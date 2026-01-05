@@ -1,0 +1,20 @@
+# Maven / Spring Boot
+target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings
+.env
+
+# Eclipse / IDE
+*.metadata
+*.bak
+*.tmp
+
+# Others
+.DS_Store
